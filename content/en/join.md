@@ -8,9 +8,7 @@ You do not need any prior knowledge about AI to get involved. Everyone who
 wants to work for a safe development of AI is welcome.
 
 {{< callout type="info" >}}
-**[Join our WhatsApp group](https://chat.whatsapp.com/GxmgVt6B35h1zEvRDpoUqr)** to stay up to date and meet us.
-
-<img src="/images/whatsapp-qr.svg" alt="QR code to join the PauseAI Freiburg WhatsApp group" width="180" height="180" style="margin-top:1rem">
+**Write to us at [leroy@pause-ai-stuttgart.de](mailto:leroy@pause-ai-stuttgart.de)** to stay up to date and meet us.
 {{< /callout >}}
 
 ## How you can help

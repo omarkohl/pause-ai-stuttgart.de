@@ -1,6 +1,6 @@
-# pause-ai-freiburg.de
+# pause-ai-stuttgart.de
 
-Source of the [PauseAI Freiburg](https://pause-ai-freiburg.de) website.
+Source of the [PauseAI Stuttgart](https://pause-ai-stuttgart.de) website.
 
 Built with [Hugo](https://gohugo.io) and the
 [Hextra](https://imfing.github.io/hextra/) theme. German is the
@@ -51,7 +51,7 @@ hugo new content content/en/events/2026-11-meetup.md
 title: "Stammtisch"
 eventDate: 2026-11-14T18:00:00+01:00   # start, always with UTC offset
 eventEnd: 2026-11-14T20:30:00+01:00    # optional
-location: "Café XY, Freiburg"
+location: "Café XY, Stuttgart"
 summary: "Short text for the event list."
 translationKey: "2026-11-stammtisch"
 ---
@@ -121,9 +121,9 @@ The [GitHub Actions workflow](.github/workflows/hugo.yaml) follows the
 
 1. GitHub repository → **Settings → Pages → Build and deployment → Source**:
    select **GitHub Actions**.
-2. Settings → Pages → **Custom domain**: enter `pause-ai-freiburg.de` and save.
+2. Settings → Pages → **Custom domain**: enter `pause-ai-stuttgart.de` and save.
    No `CNAME` file is needed for Actions-based deployments.
-3. At the DNS provider of `pause-ai-freiburg.de`, create:
+3. At the DNS provider of `pause-ai-stuttgart.de`, create:
 
    | Name  | Type  | Value                                     |
    | ----- | ----- | ----------------------------------------- |

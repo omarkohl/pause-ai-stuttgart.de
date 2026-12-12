@@ -74,7 +74,7 @@ jobs:
 
       - name: Build
         env:
-          BASE_URL: ${{ steps.pages.outputs.base_url || 'https://pause-ai-freiburg.de' }}
+          BASE_URL: ${{ steps.pages.outputs.base_url || 'https://pause-ai-stuttgart.de' }}
         run: |
           hugo build \
             --gc \

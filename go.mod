@@ -1,4 +1,4 @@
-module github.com/omarkohl/pause-ai-freiburg.de
+module github.com/omarkohl/pause-ai-stuttgart.de
 
 go 1.27.1
 

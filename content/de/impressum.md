@@ -12,8 +12,8 @@ Weisestr. 23
 
 ## Kontakt
 
-Email: omar@pause-ai-freiburg.de
+Email: leroy@pause-ai-stuttgart.de
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-Omar Kohl, Anschrift wie oben.
+Leroy Schmidt, Anschrift wie oben.

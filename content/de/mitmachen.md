@@ -8,9 +8,7 @@ Du brauchst kein Vorwissen über KI, um mitzumachen. Bei uns sind alle
 willkommen, die sich für eine sichere Entwicklung von KI einsetzen wollen.
 
 {{< callout type="info" >}}
-**[Tritt unserer WhatsApp-Gruppe bei](https://chat.whatsapp.com/GxmgVt6B35h1zEvRDpoUqr)**, um auf dem Laufenden zu bleiben und uns kennenzulernen.
-
-<img src="/images/whatsapp-qr.svg" alt="QR-Code zum Beitritt zur WhatsApp-Gruppe von PauseAI Freiburg" width="180" height="180" style="margin-top:1rem">
+**Schreib uns an [leroy@pause-ai-stuttgart.de](mailto:leroy@pause-ai-stuttgart.de)**, um auf dem Laufenden zu bleiben und uns kennenzulernen.
 {{< /callout >}}
 
 ## So kannst du mitmachen

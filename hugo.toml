@@ -1,5 +1,5 @@
-baseURL = "https://pause-ai-freiburg.de/"
-title = "PauseAI Freiburg"
+baseURL = "https://pause-ai-stuttgart.de/"
+title = "PauseAI Stuttgart"
 defaultContentLanguage = "de"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
@@ -58,7 +58,7 @@ timeZone = "Europe/Berlin"
     weight = 1
     copyright = "Inhalte unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders angegeben."
     [languages.de.params]
-      description = "PauseAI Freiburg – Wir setzen uns für eine internationale Pause bei der Entwicklung der gefährlichsten KI-Systeme ein."
+      description = "PauseAI Stuttgart – Wir setzen uns für eine internationale Pause bei der Entwicklung der gefährlichsten KI-Systeme ein."
 
     [[languages.de.menus.main]]
       name = "Termine"
@@ -94,7 +94,7 @@ timeZone = "Europe/Berlin"
     weight = 2
     copyright = "Content licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), unless otherwise marked."
     [languages.en.params]
-      description = "PauseAI Freiburg – We campaign for an international pause on the development of the most dangerous AI systems."
+      description = "PauseAI Stuttgart – We campaign for an international pause on the development of the most dangerous AI systems."
 
     [[languages.en.menus.main]]
       name = "Events"
