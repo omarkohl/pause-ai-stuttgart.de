@@ -126,3 +126,7 @@ diesem Tag online.
 [Erstelle ein Issue](https://github.com/omarkohl/pause-ai-stuttgart.de/issues)
 oder schreib an [leroy@pause-ai-stuttgart.de](mailto:leroy@pause-ai-stuttgart.de).
 Du kannst uns auch einfach deinen Text schicken, und wir tragen ihn ein.
+
+Das ist der Kontakt für die Stuttgarter Website. Für eine Kopie für deine eigene
+Stadt siehe
+[Eine Website für deine eigene Stadt](../README.de.md#eine-website-für-deine-eigene-stadt).

@@ -121,3 +121,6 @@ that day.
 [Open an issue](https://github.com/omarkohl/pause-ai-stuttgart.de/issues) or
 write to [leroy@pause-ai-stuttgart.de](mailto:leroy@pause-ai-stuttgart.de). You can
 also send us your text, and we will add it.
+
+This is the contact for the Stuttgart website. For a copy for your own city, see
+[A website for your own city](../README.md#a-website-for-your-own-city).
