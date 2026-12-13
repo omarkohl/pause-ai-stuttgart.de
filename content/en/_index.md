@@ -1,5 +1,4 @@
 ---
-title: "PauseAI Stuttgart"
 layout: hextra-home
 translationKey: "home"
 ---
@@ -25,7 +24,7 @@ translationKey: "home"
 
 <div class="hero-actions hx:mb-6">
 {{< hextra/hero-button text="Get involved" link="/en/join/" >}}
-{{< hextra/hero-button text="Write to us" link="mailto:leroy@pause-ai-stuttgart.de" >}}
+{{< contact-button >}}
 </div>
 
 <div class="hx:mt-6"></div>

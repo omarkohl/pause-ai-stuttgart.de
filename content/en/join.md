@@ -7,9 +7,7 @@ translationKey: "join"
 You do not need any prior knowledge about AI to get involved. Everyone who
 wants to work for a safe development of AI is welcome.
 
-{{< callout type="info" >}}
-**Write to us at [leroy@pause-ai-stuttgart.de](mailto:leroy@pause-ai-stuttgart.de)** to stay up to date and meet us.
-{{< /callout >}}
+{{< contact-callout >}}
 
 ## How you can help
 

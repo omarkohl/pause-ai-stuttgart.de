@@ -14,8 +14,8 @@ Weisestr. 23
 
 ## Contact
 
-Email: leroy@pause-ai-stuttgart.de
+Email: [{{< param "local.email" >}}](mailto:{{< param "local.email" >}})
 
 ## Responsible according to § 18 (2) MStV
 
-Leroy Schmidt, address as above.
+{{< param "local.contactName" >}}, address as above.

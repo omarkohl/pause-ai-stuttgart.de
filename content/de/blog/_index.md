@@ -1,5 +1,5 @@
 ---
 title: "Blog"
-description: "Neuigkeiten und Gedanken von PauseAI Stuttgart."
+description: "Neuigkeiten und Gedanken aus unserer Gruppe."
 translationKey: "blog"
 ---

@@ -7,9 +7,7 @@ translationKey: "join"
 Du brauchst kein Vorwissen über KI, um mitzumachen. Bei uns sind alle
 willkommen, die sich für eine sichere Entwicklung von KI einsetzen wollen.
 
-{{< callout type="info" >}}
-**Schreib uns an [leroy@pause-ai-stuttgart.de](mailto:leroy@pause-ai-stuttgart.de)**, um auf dem Laufenden zu bleiben und uns kennenzulernen.
-{{< /callout >}}
+{{< contact-callout >}}
 
 ## So kannst du mitmachen
 
