@@ -18,7 +18,6 @@ translationKey: "home"
   Wir setzen uns für eine internationale Pause bei der Entwicklung der
   gefährlichsten KI-Systeme ein – so lange, bis wir wissen, wie wir sie
   sicher bauen können.
-  Superintelligenz bedroht uns alle!
 {{< /hextra/hero-subtitle >}}
 </div>
 
