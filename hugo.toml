@@ -36,7 +36,7 @@ timeZone = "Europe/Berlin"
   contactName = "Leroy Schmidt" # legally responsible person, shown in the imprint
   email = "leroy@pause-ai-stuttgart.de"
   # Invite link. Leave empty ("") to show the email address instead.
-  whatsapp = ""
+  whatsapp = "https://chat.whatsapp.com/DWWpHbu8fu9Dsq5LNJO3bS"
   # Visitor statistics: the "xyz" in xyz.goatcounter.com. Leave empty ("") for none.
   goatcounter = "pause-ai-stuttgart"
 
