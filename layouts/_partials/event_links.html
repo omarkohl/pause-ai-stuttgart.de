@@ -1,0 +1,20 @@
+{{- /*
+Links of an event page to the same event on other sites, from the optional
+"links" front matter: a list of entries with "url" and optional "name".
+Known sites (Meetup, Luma) get their name and logo (see data/icons.yaml);
+other sites show their host name, or "name" if given, and a link icon.
+*/ -}}
+{{- $meetup := dict "name" "Meetup" "icon" "meetup" -}}
+{{- $luma := dict "name" "Luma" "icon" "luma" -}}
+{{- $known := dict
+  "meetup.com" $meetup "meetu.ps" $meetup
+  "luma.com" $luma "lu.ma" $luma
+-}}
+{{- range .Params.links }}
+  {{- if not .url }}{{ errorf "%s: every entry of links needs a url" $.File.Path }}{{ end }}
+  {{- $host := strings.TrimPrefix "www." (urls.Parse .url).Hostname }}
+  {{- $site := index $known $host | default dict }}
+  {{- $name := .name | default $site.name | default $host }}
+  <a class="action-button" href="{{ .url }}" target="_blank" rel="noopener">
+    {{- partial "utils/icon.html" (dict "name" ($site.icon | default "link")) }}{{ $name }}</a>
+{{- end }}
