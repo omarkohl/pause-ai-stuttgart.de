@@ -1,3 +1,29 @@
 [tools]
 go = "1.27.1"
 hugo-extended = "0.167.0"
+
+[tasks.pdf]
+description = "Build the PDF versions of articles into static/files/"
+run = '''
+set -e
+for dir in latex/*/; do
+  name=$(basename "$dir")
+  (cd "$dir" && latexmk -interaction=nonstopmode -halt-on-error)
+  cp "$dir/build/$name.pdf" "static/files/$name.pdf"
+done
+'''
+
+[tasks.share-images]
+description = "Render the share preview images of blog posts into static/images/blog/, and the background of event previews"
+run = '''
+set -e
+browser=${CHROMIUM:-chromium}
+render() {
+  "$browser" --headless --disable-gpu --hide-scrollbars --window-size=1200,675 \
+    --screenshot="$PWD/$2" "file://$PWD/$1"
+}
+for src in share-images/*.html; do
+  render "$src" "static/images/blog/$(basename "$src" .html).png"
+done
+render share-images/generated/background.html assets/images/share-background.png
+'''
